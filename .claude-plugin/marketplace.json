@@ -1,0 +1,8 @@
+{
+  "name": "mcorreiab/skills",
+  "description": "Personal skills collection",
+  "version": "1.0.0",
+  "skills": [
+    "skills/update-claude-md"
+  ]
+}
